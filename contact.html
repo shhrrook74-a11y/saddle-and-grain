@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Saddle &amp; Grain</title>
+  <meta name="description" content="Talk to the Saddle & Grain workshop in Portland, Oregon. Questions about a piece, a repair or a custom order are always welcome.">
+  <meta name="theme-color" content="#17110a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="font" href="assets/fonts/teko-var-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/montserrat-var-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/allura-400-latin.woff2" type="font/woff2" crossorigin>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact — Saddle &amp; Grain">
+  <meta property="og:description" content="Talk to the workshop. Questions, repairs and custom orders.">
+  <meta property="og:image" content="assets/img/process-cut.jpg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body data-page="contact">
+  <div data-site-header></div>
+
+  <main>
+    <section class="page-hero page-hero--contact">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb breadcrumb--light" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span>Contact</span>
+        </nav>
+        <p class="eyebrow">Contact</p>
+        <h1>Talk to the workshop.</h1>
+        <p class="page-hero__copy">Questions about a piece, a repair, or a custom order? Write to us — a person at the bench will answer.</p>
+      </div>
+    </section>
+
+    <section class="contact-page">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">Write to us</p>
+          <h2>Good questions deserve a proper answer.</h2>
+          <p>We are a small team, so replies can take a day or two. Every message is read by someone who actually makes the pieces.</p>
+
+          <div class="contact-details">
+            <div class="contact-details__block">
+              <h3>Visit the workshop</h3>
+              <p>418 Marion Street<br>Portland, Oregon 97205</p>
+            </div>
+            <div class="contact-details__block">
+              <h3>Email</h3>
+              <a href="mailto:hello@saddlegrain.co">hello@saddlegrain.co</a>
+            </div>
+            <div class="contact-details__block">
+              <h3>Phone</h3>
+              <a href="tel:+15035550148">+1 (503) 555-0148</a>
+            </div>
+            <div class="contact-details__block">
+              <h3>Opening hours</h3>
+              <dl class="contact-hours">
+                <dt>Monday – Friday</dt><dd>9am – 6pm</dd>
+                <dt>Saturday</dt><dd>10am – 4pm</dd>
+                <dt>Sunday</dt><dd>Closed</dd>
+              </dl>
+            </div>
+          </div>
+
+          <div class="contact-photo">
+            <img src="assets/img/process-tools.jpg" alt="The Saddle and Grain workbench" width="1200" height="900" loading="lazy">
+            <span>Marion Street · Portland</span>
+          </div>
+        </div>
+
+        <form class="contact-form" data-contact-form novalidate>
+          <div class="contact-form__row">
+            <label>Your name
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label>Email address
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+          </div>
+
+          <label>Subject
+            <select name="subject">
+              <option value="general">General question</option>
+              <option value="order">Order or shipping</option>
+              <option value="repair">A repair</option>
+              <option value="custom">Custom order</option>
+            </select>
+          </label>
+
+          <label>Your message
+            <textarea name="message" required></textarea>
+          </label>
+
+          <button class="btn btn--dark" type="submit">Send message
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="contact-form__message" data-contact-message role="status"></p>
+          <p class="fine">Demo form — no message is actually sent.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+  <div data-site-overlays></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

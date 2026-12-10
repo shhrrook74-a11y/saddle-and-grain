@@ -5,6 +5,11 @@
 (() => {
   'use strict';
 
+  const LANG = document.documentElement.lang.toLowerCase().startsWith('ar') ? 'ar' : 'en';
+  const IS_AR = LANG === 'ar';
+  const T = (window.SG_I18N && (window.SG_I18N[LANG] || window.SG_I18N.en)) || {};
+  const tr = (key, fallback) => (T[key] !== undefined ? T[key] : fallback);
+
   /* ------------------------------
      Catalog
      ------------------------------ */
@@ -94,6 +99,108 @@
   const CART_KEY = 'saddle-grain-cart-v1';
   const FREE_SHIP = 150;
 
+  /* ------------------------------
+     Arabic catalogue + shared meta
+     ------------------------------ */
+  const PRODUCT_META = {
+    'field-bifold': {
+      category: 'wallets',
+      nameAr: 'محفظة الميدان',
+      kickerAr: 'للاستخدام اليومي · رقم 01',
+      colorAr: 'كستنائي',
+      altAr: 'محفظة جلد كستنائية كاملة الحبيبات، مغلقة',
+      descriptionAr: 'أكثر قطعنا رفقًا بك. لوحان من الجلد كامل الحبيبات، مشطوفان بدقة، مخيطان يدويًا، وحافته مصقولة حتى تلمع. تبدأ صلبة ثم تصبح أكثر شخصية مع الوقت.',
+      keywordsAr: 'محفظة جلد كستنائي بطاقات نقود هدية',
+      gallery: ['assets/img/wallet-chestnut.jpg', 'assets/img/process-wallet.jpg', 'assets/img/story-craftsman.jpg'],
+      specsAr: [
+        ['المادة', 'جلد طبيعي كامل الحبيبات'],
+        ['السعة', 'ستة جيوب بطاقات وجيبان للأوراق'],
+        ['الخياطة', 'خيط كتان مخيط يدويًا'],
+        ['المقاس', '4.5 × 3.6 بوصة مطوية']
+      ]
+    },
+    'slim-cardholder': {
+      category: 'wallets',
+      nameAr: 'حافظة البطاقات',
+      kickerAr: 'حمل خفيف · رقم 04',
+      colorAr: 'أبنوسي',
+      altAr: 'حافظة بطاقات جلدية أبنوسية بجيبين',
+      descriptionAr: 'قطعة للجيب الأمامي في الأيام التي تسافر فيها خفيفًا. جيبا بطاقات وجيب أوسط، مقطوعة من قطعة واحدة من جلد أبنوسي ومغلقة بصف واحد من الخياطة اليدوية.',
+      keywordsAr: 'حافظة بطاقات محفظة صغيرة جلد أبنوسي',
+      gallery: ['assets/img/wallet-ebony.jpg', 'assets/img/process-wallet.jpg', 'assets/img/process-tools.jpg'],
+      specsAr: [
+        ['المادة', 'جلد طبيعي كامل الحبيبات'],
+        ['السعة', 'جيبا بطاقات وجيب أوسط'],
+        ['الخياطة', 'خيط كتان مخيط يدويًا'],
+        ['المقاس', '4 × 2.8 بوصة']
+      ]
+    },
+    'legacy-wallet': {
+      category: 'wallets',
+      nameAr: 'محفظة الإرث',
+      kickerAr: 'للاستخدام اليومي · رقم 07',
+      colorAr: 'إسبريسو',
+      altAr: 'محفظة جلد إسبريسو كاملة الحبيبات',
+      descriptionAr: 'صُنعت لتتسع لحياة كاملة: ثمانية جيوب للبطاقات، وجيبان للأوراق النقدية، وجيب مخفي لما تفضّل ألا تفقده. محفظة تُسلّمها لمن بعدك.',
+      keywordsAr: 'محفظة جلد إسبريسو هدية إرث بطاقات',
+      gallery: ['assets/img/wallet-espresso.jpg', 'assets/img/process-wallet.jpg', 'assets/img/story-craftsman.jpg'],
+      specsAr: [
+        ['المادة', 'جلد طبيعي كامل الحبيبات'],
+        ['السعة', 'ثمانية جيوب وجيبا نقود'],
+        ['الخياطة', 'خيط كتان مخيط يدويًا'],
+        ['المقاس', '4.7 × 3.8 بوصة مطوية']
+      ]
+    },
+    'saddle-bag': {
+      category: 'bags',
+      nameAr: 'حقيبة السرج',
+      kickerAr: 'الأيقونة · رقم 09',
+      colorAr: 'بني عتيق',
+      altAr: 'حقيبة السرج بالجلد البني العتيق على الخرسانة',
+      descriptionAr: 'أول تصميم لنا، لم يتغير منذ 2014. مقطوعة من جلد واحد، مبنية على أجزاء نحاسية صلبة، وحوافها مصقولة يدويًا لتصبح أجمل مع الاستخدام.',
+      keywordsAr: 'حقيبة سرج جلد بني نحاس حمل',
+      gallery: ['assets/img/satchel.jpg', 'assets/img/process-cut.jpg', 'assets/img/story-craftsman.jpg'],
+      specsAr: [
+        ['المادة', 'جلد طبيعي كامل الحبيبات'],
+        ['المعدن', 'نحاس صلب'],
+        ['الخياطة', 'خيط كتان مخيط يدويًا'],
+        ['الأبعاد', '15 × 11 × 5 بوصة']
+      ]
+    },
+    'wayfarer': {
+      category: 'bags',
+      nameAr: 'حقيبة المسافر',
+      kickerAr: 'للأيام · رقم 12',
+      colorAr: 'بني عتيق',
+      altAr: 'حقيبة المسافر الكروس على الكتف',
+      descriptionAr: 'حقيبة كتف تتسع ليومك ولا أكثر. الحزام مقطوع من الجلد نفسه، لذا يلين ويأخذ شكل كتفك بدلًا من أن يقاومه.',
+      keywordsAr: 'حقيبة كروس كتف جلد بني يومية',
+      gallery: ['assets/img/crossbody.jpg', 'assets/img/satchel.jpg', 'assets/img/process-wallet.jpg'],
+      specsAr: [
+        ['المادة', 'جلد طبيعي كامل الحبيبات'],
+        ['الحزام', 'قابل للتعديل حتى 48 بوصة'],
+        ['الداخل', 'جيب داخلي واحد مبطن بالشامواه'],
+        ['الأبعاد', '11 × 9 × 3 بوصة']
+      ]
+    }
+  };
+
+  Object.entries(PRODUCT_META).forEach(([id, meta]) => {
+    if (PRODUCTS[id]) Object.assign(PRODUCTS[id], meta);
+  });
+
+  const pField = (product, field) => (
+    IS_AR && product[`${field}Ar`] ? product[`${field}Ar`] : product[field]
+  );
+  const pName = (product) => pField(product, 'name');
+  const pKicker = (product) => pField(product, 'kicker');
+  const pColor = (product) => pField(product, 'color');
+  const pAlt = (product) => pField(product, 'alt');
+  const pDescription = (product) => pField(product, 'description');
+  const pSpecs = (product) => (IS_AR && product.specsAr) || product.specs;
+  const pKeywords = (product) => `${product.keywords} ${product.keywordsAr || ''}`.trim();
+  const pGallery = (product) => product.gallery || [product.image];
+
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
 
@@ -102,6 +209,10 @@
     currency: 'USD',
     maximumFractionDigits: 0
   }).format(value);
+
+  const asset = (path) => (
+    IS_AR && path && path.startsWith('assets/') ? `../${path}` : path
+  );
 
   const escapeHtml = (value) => String(value)
     .replace(/&/g, '&amp;')
@@ -181,9 +292,11 @@
     const hasItems = count > 0;
 
     $$('[data-cart-count]').forEach((node) => { node.textContent = String(count); });
-    $$('[data-cart-count-inline]').forEach((node) => { node.textContent = `(${count})`; });
+    $$('[data-cart-count-inline]').forEach((node) => {
+      node.textContent = T.cartCount ? T.cartCount(count) : `(${count})`;
+    });
     $$('[data-cart-open]').forEach((button) => {
-      button.setAttribute('aria-label', count === 0 ? 'Open your bag, empty' : `Open your bag, ${count} ${count === 1 ? 'item' : 'items'}`);
+      button.setAttribute('aria-label', T.bagAria ? T.bagAria(count) : `Open your bag, ${count} items`);
     });
 
     cartItems.hidden = !hasItems;
@@ -194,24 +307,25 @@
     cartItems.innerHTML = cart.map((item) => {
       const product = PRODUCTS[item.id];
       if (!product) return '';
+      const name = pName(product);
       return `
         <article class="cart-item" data-cart-id="${item.id}">
-          <img class="cart-item__img" src="${product.image}" alt="" width="78" height="100" loading="lazy">
+          <img class="cart-item__img" src="${asset(product.image)}" alt="" width="78" height="100" loading="lazy">
           <div class="cart-item__info">
             <div class="cart-item__top">
-              <h3 class="cart-item__name">${escapeHtml(product.name)}</h3>
-              <button class="cart-item__remove" type="button" data-cart-action="remove" aria-label="Remove ${escapeHtml(product.name)}">
+              <h3 class="cart-item__name">${escapeHtml(name)}</h3>
+              <button class="cart-item__remove" type="button" data-cart-action="remove" aria-label="${escapeHtml(T.removeAria ? T.removeAria(name) : `Remove ${name}`)}">
                 <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
               </button>
             </div>
-            <p class="cart-item__meta">${escapeHtml(product.color)} · Full-grain</p>
+            <p class="cart-item__meta">${escapeHtml(pColor(product))} · ${escapeHtml(T.fullGrain || 'Full-grain')}</p>
             <div class="cart-item__bottom">
               <div class="qty">
-                <button type="button" data-cart-action="minus" aria-label="Decrease quantity of ${escapeHtml(product.name)}">
+                <button type="button" data-cart-action="minus" aria-label="${escapeHtml(T.decQtyAria ? T.decQtyAria(name) : `Decrease quantity of ${name}`)}">
                   <svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg>
                 </button>
                 <span aria-live="polite">${item.qty}</span>
-                <button type="button" data-cart-action="plus" aria-label="Increase quantity of ${escapeHtml(product.name)}">
+                <button type="button" data-cart-action="plus" aria-label="${escapeHtml(T.incQtyAria ? T.incQtyAria(name) : `Increase quantity of ${name}`)}">
                   <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
                 </button>
               </div>
@@ -225,11 +339,11 @@
 
     const remaining = Math.max(0, FREE_SHIP - total);
     if (!hasItems) {
-      shipMessage.textContent = `Free shipping on orders over ${money(FREE_SHIP)}.`;
+      shipMessage.textContent = T.shipNone || `Free shipping on orders over ${money(FREE_SHIP)}.`;
     } else if (remaining > 0) {
-      shipMessage.textContent = `You are ${money(remaining)} away from free shipping.`;
+      shipMessage.textContent = T.shipRemaining ? T.shipRemaining(money(remaining)) : `You are ${money(remaining)} away from free shipping.`;
     } else {
-      shipMessage.textContent = 'Free shipping unlocked. Nicely done.';
+      shipMessage.textContent = T.shipUnlocked || 'Free shipping unlocked. Nicely done.';
     }
     shipBar.style.width = `${Math.min(100, (total / FREE_SHIP) * 100)}%`;
   };
@@ -339,7 +453,7 @@
   });
   $$('[data-checkout]').forEach((button) => {
     button.addEventListener('click', () => {
-      showToast('Demo checkout — no payment has been taken.');
+      showToast(T.checkoutToast || 'Demo checkout — no payment has been taken.');
     });
   });
 
@@ -354,16 +468,18 @@
     if (!product) return;
     currentProductId = id;
     quickviewTrigger = trigger;
-    qvImage.src = product.image;
-    qvImage.alt = product.alt;
-    qvKicker.textContent = product.kicker;
-    qvTitle.textContent = product.name;
+    qvImage.src = asset(product.image);
+    qvImage.alt = pAlt(product);
+    qvKicker.textContent = pKicker(product);
+    qvTitle.textContent = pName(product);
     qvPrice.textContent = money(product.price);
-    qvCopy.textContent = product.description;
-    qvSpecs.innerHTML = product.specs
+    qvCopy.textContent = pDescription(product);
+    qvSpecs.innerHTML = pSpecs(product)
       .map(([label, value]) => `<li><span>${escapeHtml(label)}</span><span>${escapeHtml(value)}</span></li>`)
       .join('');
     qvAdd.dataset.qvAdd = id;
+    const detailsLink = $('[data-qv-link]');
+    if (detailsLink) detailsLink.href = `product.html?id=${encodeURIComponent(id)}`;
     setOverlay(quickviewModal, true);
     focusIfPossible(quickviewPanel);
   };
@@ -411,8 +527,10 @@
   const navSections = ['shop', 'process', 'makers', 'reviews']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
+  const hasScrollSpy = navSections.length > 0;
 
   const updateActiveNav = () => {
+    if (!hasScrollSpy) return;
     const marker = window.innerHeight * 0.42;
     let current = null;
     navSections.forEach((section) => {
@@ -483,10 +601,10 @@
     const product = PRODUCTS[id];
     return `
       <button class="search-result" type="button" data-result="${id}">
-        <img src="${product.image}" alt="" width="58" height="72" loading="lazy">
+        <img src="${asset(product.image)}" alt="" width="58" height="72" loading="lazy">
         <span class="search-result__info">
           <span class="search-result__text">
-            <span class="search-result__name">${escapeHtml(product.name)}</span>
+            <span class="search-result__name">${escapeHtml(pName(product))}</span>
             <span class="search-result__price">${money(product.price)}</span>
           </span>
           <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
@@ -498,21 +616,25 @@
     const term = query.trim().toLowerCase();
     if (!term) {
       searchResults.innerHTML = `
-        <p class="search__hint">Browse all pieces · try “wallet”, “satchel” or “crossbody”</p>
+        <p class="search__hint">${escapeHtml(T.searchBrowse || 'Browse all pieces')}</p>
         ${Object.keys(PRODUCTS).map(searchResultMarkup).join('')}`;
       return;
     }
     const matches = Object.keys(PRODUCTS).filter((id) => {
       const product = PRODUCTS[id];
-      const haystack = `${product.name} ${product.color} ${product.kicker} ${product.keywords}`.toLowerCase();
+      const haystack = `${product.name} ${product.nameAr || ''} ${product.color} ${product.colorAr || ''} ${product.kicker} ${product.kickerAr || ''} ${pKeywords(product)}`.toLowerCase();
       return haystack.includes(term);
     });
     if (!matches.length) {
-      searchResults.innerHTML = `<p class="search__empty">No pieces found for “${escapeHtml(query.trim())}”. Try “wallet” or “bag”.</p>`;
+      const noResults = T.searchNoResults
+        ? T.searchNoResults(query.trim())
+        : `No pieces found for “${query.trim()}”. Try “wallet” or “bag”.`;
+      searchResults.innerHTML = `<p class="search__empty">${escapeHtml(noResults)}</p>`;
       return;
     }
+    const found = T.searchFound ? T.searchFound(matches.length) : `${matches.length} pieces found`;
     searchResults.innerHTML = `
-      <p class="search__hint">${matches.length} ${matches.length === 1 ? 'piece' : 'pieces'} found</p>
+      <p class="search__hint">${escapeHtml(found)}</p>
       ${matches.map(searchResultMarkup).join('')}`;
   };
 
@@ -586,7 +708,7 @@
     if (!accountForm.reportValidity()) return;
     accountForm.reset();
     closeAccount(false);
-    showToast('Signed in. Welcome back to the workshop. (Demo only)');
+    showToast(T.accountSuccess || 'Signed in. Welcome back to the workshop. (Demo only)');
   });
 
   /* ------------------------------
@@ -606,16 +728,16 @@
       const valid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
 
       if (!valid) {
-        newsletterMessage.textContent = 'Please enter a valid email address.';
+        newsletterMessage.textContent = T.newsletterInvalid || 'Please enter a valid email address.';
         newsletterMessage.classList.add('is-error');
         emailInput.focus();
         return;
       }
 
-      newsletterMessage.textContent = 'You are on the list. Welcome to the workshop.';
+      newsletterMessage.textContent = T.newsletterSuccess || 'You are on the list. Welcome to the workshop.';
       newsletterForm.reset();
       submitButton.disabled = true;
-      submitButton.innerHTML = 'Subscribed';
+      submitButton.textContent = T.subscribed || 'Subscribed';
       submitButton.style.opacity = '.55';
       submitButton.style.cursor = 'default';
     });
@@ -637,7 +759,10 @@
   $$('[data-soon]').forEach((link) => {
     link.addEventListener('click', (event) => {
       event.preventDefault();
-      showToast(`${link.dataset.soon} is a placeholder in this demo.`);
+      const message = T.socialToast
+        ? T.socialToast(link.dataset.soon)
+        : `${link.dataset.soon} is a placeholder in this demo.`;
+      showToast(message);
     });
   });
 
@@ -664,4 +789,25 @@
      ------------------------------ */
   $$('[data-year]').forEach((node) => { node.textContent = String(new Date().getFullYear()); });
   renderCart();
+
+  /* Shared API for shop, product and static inner pages */
+  window.SG = {
+    lang: LANG,
+    isArabic: IS_AR,
+    strings: T,
+    products: PRODUCTS,
+    money,
+    asset,
+    addToCart,
+    openQuickview,
+    openCart,
+    closeCart,
+    pName,
+    pKicker,
+    pColor,
+    pAlt,
+    pDescription,
+    pSpecs,
+    pGallery
+  };
 })();

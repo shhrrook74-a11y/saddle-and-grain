@@ -66,10 +66,11 @@
   <header class="site-header" data-header>
     <div class="header__inner">
       <nav class="nav" aria-label="Primary">
-        <a href="#shop" data-nav>Shop</a>
+        <a href="shop.html">Shop</a>
         <a href="#process" data-nav>Process</a>
         <a href="#makers" data-nav>Makers</a>
-        <a href="#reviews" data-nav>Reviews</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
 
       <button class="menu-btn" type="button" data-menu-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
@@ -85,6 +86,7 @@
         <button class="icon-btn" type="button" data-search-open aria-label="Search the workshop">
           <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
         </button>
+        <a class="lang-btn" href="ar/index.html" lang="ar" aria-label="Switch to Arabic">AR</a>
         <button class="account-btn" type="button" data-account-open>Log in</button>
         <button class="cart-btn" type="button" data-cart-open aria-label="Open your bag">
           <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
@@ -109,7 +111,7 @@
         <p class="hero__eyebrow">Handmade in small batches — Portland, Oregon</p>
         <h1 class="hero__title" id="hero-title">Honest leather<br>built for life</h1>
         <p class="hero__sub">Full-grain hides. Hand-cut, hand-stitched, and burnished on the bench — never on a conveyor belt.</p>
-        <a class="hero__link" href="#shop">Explore the collection
+        <a class="hero__link" href="shop.html">Explore the collection
           <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
         </a>
         <div class="hero__meta">
@@ -146,7 +148,9 @@
             </button>
             <div class="product-card__row">
               <div>
-                <h3 class="product-card__name">The Field Bifold</h3>
+                <a class="product-card__name-link" href="product.html?id=field-bifold">
+                  <h3 class="product-card__name">The Field Bifold</h3>
+                </a>
                 <p class="product-card__meta">Chestnut · Full-grain</p>
               </div>
               <p class="product-card__price">$160</p>
@@ -165,7 +169,9 @@
             </button>
             <div class="product-card__row">
               <div>
-                <h3 class="product-card__name">The Slim Cardholder</h3>
+                <a class="product-card__name-link" href="product.html?id=slim-cardholder">
+                  <h3 class="product-card__name">The Slim Cardholder</h3>
+                </a>
                 <p class="product-card__meta">Ebony · Full-grain</p>
               </div>
               <p class="product-card__price">$95</p>
@@ -183,7 +189,9 @@
             </button>
             <div class="product-card__row">
               <div>
-                <h3 class="product-card__name">The Legacy Wallet</h3>
+                <a class="product-card__name-link" href="product.html?id=legacy-wallet">
+                  <h3 class="product-card__name">The Legacy Wallet</h3>
+                </a>
                 <p class="product-card__meta">Espresso · Full-grain</p>
               </div>
               <p class="product-card__price">$185</p>
@@ -196,9 +204,9 @@
         </div>
 
         <div class="products__more" data-reveal>
-          <button class="text-link" type="button" data-search-open>Explore all pieces
+          <a class="text-link" href="shop.html">Explore all pieces
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -336,9 +344,9 @@
           <button class="btn btn--dark" type="button" data-add="saddle-bag">Add to bag
             <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
           </button>
-          <button class="text-link" type="button" data-quickview="saddle-bag">View details
+          <a class="text-link" href="product.html?id=saddle-bag">View details
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -363,9 +371,9 @@
           <button class="btn btn--dark" type="button" data-add="wayfarer">Add to bag
             <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
           </button>
-          <button class="text-link" type="button" data-quickview="wayfarer">View details
+          <a class="text-link" href="product.html?id=wayfarer">View details
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -467,10 +475,10 @@
         <nav class="footer__col" aria-label="Shop">
           <h3>Shop</h3>
           <ul>
-            <li><a href="#shop">The Field Bifold</a></li>
-            <li><a href="#shop">The Slim Cardholder</a></li>
-            <li><a href="#saddle-bag">The Saddle Bag</a></li>
-            <li><a href="#crossbody">The Wayfarer</a></li>
+            <li><a href="shop.html">All pieces</a></li>
+            <li><a href="shop.html?filter=wallets">Wallets</a></li>
+            <li><a href="shop.html?filter=bags">Bags</a></li>
+            <li><a href="product.html?id=saddle-bag">The Saddle Bag</a></li>
           </ul>
         </nav>
 
@@ -479,8 +487,8 @@
           <ul>
             <li><a href="#process">Our process</a></li>
             <li><a href="#makers">The makers</a></li>
-            <li><a href="#newsletter">The ledger</a></li>
-            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
 
@@ -502,6 +510,7 @@
           <a href="#top" data-soon="Instagram">Instagram</a>
           <a href="#top" data-soon="Pinterest">Pinterest</a>
           <a href="#top" data-soon="YouTube">YouTube</a>
+          <a class="lang-btn lang-btn--footer" href="ar/index.html" lang="ar" aria-label="Switch to Arabic">AR</a>
         </div>
       </div>
     </div>
@@ -564,6 +573,9 @@
           <button class="btn btn--dark" type="button" data-qv-add>Add to bag
             <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
           </button>
+          <a class="text-link quickview__more" data-qv-link href="product.html">Full details
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
         </div>
         <p class="fine">Free shipping over $150 · Lifetime repairs · 30-day returns</p>
       </div>
@@ -603,14 +615,16 @@
     </div>
 
     <nav class="menu__nav" aria-label="Mobile">
-      <a href="#shop" data-menu-close><span>01</span> Shop</a>
+      <a href="shop.html" data-menu-close><span>01</span> Shop</a>
       <a href="#process" data-menu-close><span>02</span> Process</a>
       <a href="#makers" data-menu-close><span>03</span> Makers</a>
-      <a href="#reviews" data-menu-close><span>04</span> Reviews</a>
+      <a href="about.html" data-menu-close><span>04</span> About</a>
+      <a href="contact.html" data-menu-close><span>05</span> Contact</a>
     </nav>
 
     <div class="menu__foot">
       <button class="btn btn--ghost" type="button" data-account-open>Log in</button>
+      <a class="lang-btn lang-btn--menu" href="ar/index.html" lang="ar" aria-label="Switch to Arabic">AR</a>
       <div class="menu__social">
         <a href="#top" data-soon="Instagram">Instagram</a>
         <a href="#top" data-soon="Pinterest">Pinterest</a>
@@ -647,6 +661,7 @@
 
   <div class="toast" data-toast role="status" aria-live="polite"></div>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

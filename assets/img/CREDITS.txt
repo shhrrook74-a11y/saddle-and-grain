@@ -61,7 +61,13 @@ team-5.jpg
 
 Fonts
 -----
-Allura, Montserrat and Teko are self-hosted as variable WOFF2 files in
-`assets/fonts/` and licensed under the SIL Open Font License
-(https://openfontlicense.org). The individual license texts are included
-next to the font files.
+Allura, Montserrat and Teko (Latin) and Cairo and Amiri (Arabic) are
+self-hosted as WOFF2 files in `assets/fonts/` and licensed under the SIL
+Open Font License (https://openfontlicense.org). License texts are
+included next to the font files:
+
+- LICENSE-Allura.txt
+- LICENSE-Montserrat.txt
+- LICENSE-Teko.txt
+- LICENSE-Cairo.txt
+- LICENSE-Amiri.txt
