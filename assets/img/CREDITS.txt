@@ -1,0 +1,67 @@
+﻿SADDLE & GRAIN — image credits
+================================
+
+All photographs are from Unsplash and used under the Unsplash License
+(https://unsplash.com/license), which permits free commercial and
+non-commercial use. They are not taken from the reference template.
+
+hero.jpg
+  https://images.unsplash.com/photo-1607969892714-797a3d4c266a
+
+story-craftsman.jpg
+  https://images.unsplash.com/photo-1607969889240-47791571f4d2
+
+wallet-chestnut.jpg
+  https://images.unsplash.com/photo-1624538000860-24716b9050f2
+
+wallet-ebony.jpg
+  https://images.unsplash.com/photo-1601592996763-f05c9c80a7f1
+
+wallet-espresso.jpg
+  https://images.unsplash.com/photo-1620109176813-e91290f6c795
+
+satchel.jpg
+  https://images.unsplash.com/photo-1473188588951-666fce8e7c68
+
+crossbody.jpg
+  https://images.unsplash.com/photo-1510783891783-80cda42ebfd2
+
+process-cut.jpg
+  https://images.unsplash.com/photo-1793502618517-e888f447ee42
+
+process-trace.jpg
+  https://images.unsplash.com/photo-1787005241178-c9006ea9610b
+
+process-tools.jpg
+  https://images.unsplash.com/photo-1644258676710-ffb99d7d7a1b
+
+process-apron.jpg
+  https://images.unsplash.com/photo-1755924648847-f733ed2818c8
+
+process-wallet.jpg
+  https://images.unsplash.com/photo-1628483211662-9bcc692c46dc
+
+tannery.jpg
+  https://images.unsplash.com/photo-1795436292927-56d6a45acdbb
+
+team-1.jpg
+  https://images.unsplash.com/photo-1500648767791-00dcc994a43e
+
+team-2.jpg
+  https://images.unsplash.com/photo-1544005313-94ddf0286df2
+
+team-3.jpg
+  https://images.unsplash.com/photo-1506794778202-cad84cf45f1d
+
+team-4.jpg
+  https://images.unsplash.com/photo-1531123897727-8f129e1688ce
+
+team-5.jpg
+  https://images.unsplash.com/photo-1531427186611-ecfd6d936c79
+
+Fonts
+-----
+Allura, Montserrat and Teko are self-hosted as variable WOFF2 files in
+`assets/fonts/` and licensed under the SIL Open Font License
+(https://openfontlicense.org). The individual license texts are included
+next to the font files.

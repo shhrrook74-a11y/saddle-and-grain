@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Saddle &amp; Grain</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17110a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .not-found {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 120px 24px 80px;
+      background:
+        radial-gradient(80% 60% at 50% 0%, rgba(91, 69, 39, .55), transparent 70%),
+        var(--ink);
+      color: var(--cream);
+      text-align: center;
+    }
+    .not-found__inner { max-width: 620px; }
+    .not-found .brand { display: inline-flex; margin-bottom: 48px; }
+    .not-found__code {
+      font-family: var(--font-display);
+      font-size: clamp(110px, 22vw, 220px);
+      font-weight: 500;
+      line-height: .75;
+      letter-spacing: .02em;
+      color: var(--brass);
+    }
+    .not-found h1 {
+      margin-top: 18px;
+      font-family: var(--font-display);
+      font-size: clamp(38px, 6vw, 64px);
+      font-weight: 400;
+      line-height: .95;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+    }
+    .not-found p {
+      max-width: 380px;
+      margin: 18px auto 0;
+      font-size: 12px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: rgba(250, 244, 232, .6);
+    }
+    .not-found .btn { margin-top: 30px; }
+  </style>
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <main class="not-found">
+    <div class="not-found__inner">
+      <a class="brand" href="index.html" aria-label="Saddle and Grain — home">
+        <span class="brand__script">Saddle &amp; Grain</span>
+        <span class="brand__sub">Leather Goods</span>
+      </a>
+      <p class="eyebrow" style="justify-content:center;color:var(--sand)">Off the bench</p>
+      <p class="not-found__code">404</p>
+      <h1>This page isn’t in the workshop.</h1>
+      <p>The link may be old, or the piece may have moved. Head back to the collection and start again.</p>
+      <a class="btn btn--ghost" href="index.html">Back to the workshop
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
+

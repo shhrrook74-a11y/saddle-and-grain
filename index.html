@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saddle &amp; Grain — Handmade Leather Goods</title>
+  <meta name="description" content="Full-grain leather bags and small goods, cut, stitched and finished by hand in small batches. Built for a lifetime of use.">
+  <meta name="theme-color" content="#17110a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
+  <link rel="preload" as="font" href="assets/fonts/teko-var-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/montserrat-var-latin.woff2" type="font/woff2" crossorigin>
+  <link rel="preload" as="font" href="assets/fonts/allura-400-latin.woff2" type="font/woff2" crossorigin>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saddle &amp; Grain — Handmade Leather Goods">
+  <meta property="og:description" content="Full-grain leather bags and small goods, cut, stitched and finished by hand in small batches.">
+  <meta property="og:image" content="assets/img/hero.jpg">
+
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SVG sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24">
+      <path d="M5.5 8.5h13l1 12h-15l1-12z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M9 8.5V6.8a3 3 0 0 1 6 0v1.7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24">
+      <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 2.8l2.8 5.7 6.3.9-4.6 4.4 1.1 6.3L12 17.1l-5.6 3l1.1-6.3L2.9 9.4l6.3-.9L12 2.8z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-tools" viewBox="0 0 64 64">
+      <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2.5 4"/>
+      <path d="M17 47L47 17" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M41 10l13 13-6 6-13-13z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M17 47l-4 4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M47 47L17 17" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M46 46l5 5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+      <path d="M28 33c3-3 6 3 9 0" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1.5 2.5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="header__inner">
+      <nav class="nav" aria-label="Primary">
+        <a href="#shop" data-nav>Shop</a>
+        <a href="#process" data-nav>Process</a>
+        <a href="#makers" data-nav>Makers</a>
+        <a href="#reviews" data-nav>Reviews</a>
+      </nav>
+
+      <button class="menu-btn" type="button" data-menu-open aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="brand" href="#top" aria-label="Saddle and Grain, back to top">
+        <span class="brand__script">Saddle &amp; Grain</span>
+        <span class="brand__sub">Leather Goods</span>
+      </a>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-search-open aria-label="Search the workshop">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+        <button class="account-btn" type="button" data-account-open>Log in</button>
+        <button class="cart-btn" type="button" data-cart-open aria-label="Open your bag">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
+          <span class="cart-btn__count" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/img/hero.jpg" alt="" width="2200" height="1400" fetchpriority="high">
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <span class="hero__mark" aria-hidden="true">
+          <svg><use href="#i-tools"></use></svg>
+        </span>
+        <p class="hero__eyebrow">Handmade in small batches — Portland, Oregon</p>
+        <h1 class="hero__title" id="hero-title">Honest leather<br>built for life</h1>
+        <p class="hero__sub">Full-grain hides. Hand-cut, hand-stitched, and burnished on the bench — never on a conveyor belt.</p>
+        <a class="hero__link" href="#shop">Explore the collection
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+        <div class="hero__meta">
+          <span>Est. 2014</span>
+          <a class="hero__scroll" href="#shop">Scroll
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg>
+          </a>
+          <span>Full-grain · Hand-stitched</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREED -->
+    <section class="creed" aria-label="Our philosophy">
+      <blockquote>Good leather remembers every hand that shaped it.</blockquote>
+      <cite>The Saddle &amp; Grain creed</cite>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section products" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">The workshop edit</p>
+          <h2 id="shop-title">Featured pieces</h2>
+          <p class="lede">Three quiet essentials, cut from the same hide and finished by the same hands. Nothing loud, nothing wasted.</p>
+        </header>
+
+        <div class="products__grid">
+          <article class="product-card" data-reveal style="--delay:.05s">
+            <button class="product-card__media" type="button" data-quickview="field-bifold" aria-label="Quick view: The Field Bifold">
+              <img src="assets/img/wallet-chestnut.jpg" alt="Chestnut full-grain leather bifold wallet, closed" width="1200" height="800" loading="lazy">
+              <span class="badge">Bestseller</span>
+              <span class="product-card__peek">Quick view <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></span>
+            </button>
+            <div class="product-card__row">
+              <div>
+                <h3 class="product-card__name">The Field Bifold</h3>
+                <p class="product-card__meta">Chestnut · Full-grain</p>
+              </div>
+              <p class="product-card__price">$160</p>
+            </div>
+            <button class="add-btn" type="button" data-add="field-bifold">
+              Add to bag
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+            </button>
+          </article>
+
+          <article class="product-card" data-reveal style="--delay:.12s">
+            <button class="product-card__media" type="button" data-quickview="slim-cardholder" aria-label="Quick view: The Slim Cardholder">
+              <img src="assets/img/wallet-ebony.jpg" alt="Ebony leather cardholder with two card slots" width="900" height="900" loading="lazy">
+              <span class="badge">New</span>
+              <span class="product-card__peek">Quick view <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></span>
+            </button>
+            <div class="product-card__row">
+              <div>
+                <h3 class="product-card__name">The Slim Cardholder</h3>
+                <p class="product-card__meta">Ebony · Full-grain</p>
+              </div>
+              <p class="product-card__price">$95</p>
+            </div>
+            <button class="add-btn" type="button" data-add="slim-cardholder">
+              Add to bag
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+            </button>
+          </article>
+
+          <article class="product-card" data-reveal style="--delay:.19s">
+            <button class="product-card__media" type="button" data-quickview="legacy-wallet" aria-label="Quick view: The Legacy Wallet">
+              <img src="assets/img/wallet-espresso.jpg" alt="Espresso leather bifold wallet resting on dark leather" width="900" height="900" loading="lazy">
+              <span class="product-card__peek">Quick view <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></span>
+            </button>
+            <div class="product-card__row">
+              <div>
+                <h3 class="product-card__name">The Legacy Wallet</h3>
+                <p class="product-card__meta">Espresso · Full-grain</p>
+              </div>
+              <p class="product-card__price">$185</p>
+            </div>
+            <button class="add-btn" type="button" data-add="legacy-wallet">
+              Add to bag
+              <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+            </button>
+          </article>
+        </div>
+
+        <div class="products__more" data-reveal>
+          <button class="text-link" type="button" data-search-open>Explore all pieces
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRAFT BAND -->
+    <section class="craft-band" aria-labelledby="craft-band-title">
+      <div class="container craft-band__inner">
+        <div data-reveal>
+          <p class="eyebrow eyebrow--dark">From the bench</p>
+          <h2 class="craft-band__title" id="craft-band-title">Cut by hand.<br>Stitched to last.</h2>
+        </div>
+        <a class="btn btn--dark" href="#process" data-reveal style="--delay:.1s">Our process
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section--dark process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="split-head">
+          <div data-reveal>
+            <p class="eyebrow">The craft</p>
+            <h2 id="process-title">From hide<br>to heirloom.</h2>
+          </div>
+          <div class="split-head__aside" data-reveal style="--delay:.1s">
+            <p>We work slowly on purpose. Every edge is burnished, every stitch is pulled by hand, and nothing leaves the bench until it is right.</p>
+            <a class="text-link text-link--light" href="#makers">Inside the workshop
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="process-grid">
+          <figure class="process-tile process-tile--a" data-reveal>
+            <img src="assets/img/process-cut.jpg" alt="Hands cutting a leather panel with a round knife" width="1200" height="900" loading="lazy">
+            <figcaption><span>01</span> Cutting</figcaption>
+          </figure>
+          <figure class="process-tile" data-reveal style="--delay:.06s">
+            <img src="assets/img/process-trace.jpg" alt="Tracing a paper pattern onto a full-grain hide" width="1200" height="900" loading="lazy">
+            <figcaption><span>02</span> Pattern</figcaption>
+          </figure>
+          <figure class="process-tile" data-reveal style="--delay:.12s">
+            <img src="assets/img/process-tools.jpg" alt="Leatherworking tools arranged on a dark bench" width="1200" height="900" loading="lazy">
+            <figcaption><span>03</span> Assembly</figcaption>
+          </figure>
+          <figure class="process-tile" data-reveal style="--delay:.18s">
+            <img src="assets/img/process-apron.jpg" alt="A well-worn leather apron hanging in the workshop" width="800" height="1100" loading="lazy">
+            <figcaption><span>04</span> The bench</figcaption>
+          </figure>
+          <figure class="process-tile" data-reveal style="--delay:.24s">
+            <img src="assets/img/process-wallet.jpg" alt="A leather wallet, thread and shears on the workbench" width="1000" height="800" loading="lazy">
+            <figcaption><span>05</span> Finishing</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAKERS -->
+    <section class="section section--dark makers" id="makers" aria-labelledby="makers-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">The hands behind the hide</p>
+          <h2 id="makers-title">Meet the makers</h2>
+          <p class="lede">Five pairs of hands, one long bench, and a shared rule: if it isn't good enough for us, it doesn't leave.</p>
+        </header>
+
+        <div class="makers__grid">
+          <article class="maker" data-reveal>
+            <div class="maker__media">
+              <img src="assets/img/team-1.jpg" alt="Elias Ward, master saddler" width="700" height="1000" loading="lazy">
+            </div>
+            <div class="maker__meta">
+              <h3>Elias Ward</h3>
+              <p>Master Saddler</p>
+            </div>
+          </article>
+          <article class="maker" data-reveal style="--delay:.06s">
+            <div class="maker__media">
+              <img src="assets/img/team-2.jpg" alt="Mara Voss, head stitcher" width="700" height="1000" loading="lazy">
+            </div>
+            <div class="maker__meta">
+              <h3>Mara Voss</h3>
+              <p>Head Stitcher</p>
+            </div>
+          </article>
+          <article class="maker" data-reveal style="--delay:.12s">
+            <div class="maker__media">
+              <img src="assets/img/team-3.jpg" alt="Tomas Reyes, leather finisher" width="700" height="1000" loading="lazy">
+            </div>
+            <div class="maker__meta">
+              <h3>Tomas Reyes</h3>
+              <p>Leather Finisher</p>
+            </div>
+          </article>
+          <article class="maker" data-reveal style="--delay:.18s">
+            <div class="maker__media">
+              <img src="assets/img/team-4.jpg" alt="June Okafor, pattern cutter" width="700" height="1000" loading="lazy">
+            </div>
+            <div class="maker__meta">
+              <h3>June Okafor</h3>
+              <p>Pattern Cutter</p>
+            </div>
+          </article>
+          <article class="maker" data-reveal style="--delay:.24s">
+            <div class="maker__media">
+              <img src="assets/img/team-5.jpg" alt="Silas Boone, workshop foreman" width="700" height="1000" loading="lazy">
+            </div>
+            <div class="maker__meta">
+              <h3>Silas Boone</h3>
+              <p>Workshop Foreman</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPOTLIGHT 1 -->
+    <section class="spotlight" id="saddle-bag" aria-labelledby="saddle-title">
+      <div class="spotlight__media" data-reveal>
+        <img src="assets/img/satchel.jpg" alt="The Saddle Bag in vintage brown leather, resting on concrete" width="1500" height="1200" loading="lazy">
+      </div>
+      <div class="spotlight__body" data-reveal style="--delay:.08s">
+        <p class="eyebrow">The icon · No. 09</p>
+        <h2 id="saddle-title">The Saddle Bag</h2>
+        <p class="spotlight__copy">Our first silhouette, unchanged since 2014. Cut from a single hide, built around solid brass hardware, and finished with a hand-burnished edge that only gets better with use.</p>
+        <ul class="spec-list">
+          <li><span>Material</span><span>Vegetable-tanned full-grain</span></li>
+          <li><span>Hardware</span><span>Solid brass</span></li>
+          <li><span>Stitch</span><span>Hand-pulled linen thread</span></li>
+          <li><span>Dimensions</span><span>15 × 11 × 5 in</span></li>
+        </ul>
+        <p class="spotlight__price">$420</p>
+        <div class="spotlight__actions">
+          <button class="btn btn--dark" type="button" data-add="saddle-bag">Add to bag
+            <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+          </button>
+          <button class="text-link" type="button" data-quickview="saddle-bag">View details
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPOTLIGHT 2 -->
+    <section class="spotlight spotlight--flip" id="crossbody" aria-labelledby="crossbody-title">
+      <div class="spotlight__media" data-reveal>
+        <img src="assets/img/crossbody.jpg" alt="The Wayfarer crossbody bag carried over the shoulder" width="1200" height="1500" loading="lazy">
+      </div>
+      <div class="spotlight__body" data-reveal style="--delay:.08s">
+        <p class="eyebrow">The everyday · No. 12</p>
+        <h2 id="crossbody-title">The Wayfarer</h2>
+        <p class="spotlight__copy">A crossbody with room for the day and nothing more. The strap is cut from the same hide as the body, so it softens and takes your shape instead of fighting it.</p>
+        <ul class="spec-list">
+          <li><span>Material</span><span>Vegetable-tanned full-grain</span></li>
+          <li><span>Strap</span><span>Adjustable to 48 in</span></li>
+          <li><span>Interior</span><span>One slip pocket, suede lined</span></li>
+          <li><span>Dimensions</span><span>11 × 9 × 3 in</span></li>
+        </ul>
+        <p class="spotlight__price">$260</p>
+        <div class="spotlight__actions">
+          <button class="btn btn--dark" type="button" data-add="wayfarer">Add to bag
+            <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+          </button>
+          <button class="text-link" type="button" data-quickview="wayfarer">View details
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section section--walnut reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews__head">
+          <div data-reveal>
+            <p class="eyebrow">Word of mouth</p>
+            <h2 id="reviews-title">Built to be used.<br>Kept for good.</h2>
+          </div>
+          <div class="rating" data-reveal style="--delay:.1s">
+            <span class="rating__stars" aria-hidden="true">
+              <svg class="icon"><use href="#i-star"></use></svg>
+              <svg class="icon"><use href="#i-star"></use></svg>
+              <svg class="icon"><use href="#i-star"></use></svg>
+              <svg class="icon"><use href="#i-star"></use></svg>
+              <svg class="icon"><use href="#i-star"></use></svg>
+            </span>
+            <span class="rating__text">4.9 / 5 · from 1,200+ owners</span>
+          </div>
+        </div>
+
+        <div class="reviews__grid">
+          <figure class="review" data-reveal>
+            <blockquote>Three years of daily carry and the leather has only gotten better. The stitching hasn't moved a millimetre.</blockquote>
+            <figcaption><strong>Daniel R.</strong><span>Field Bifold owner</span></figcaption>
+          </figure>
+          <figure class="review" data-reveal style="--delay:.08s">
+            <blockquote>You can feel the difference the moment you pick it up. Everything else in my drawer suddenly feels disposable.</blockquote>
+            <figcaption><strong>Priya S.</strong><span>Wayfarer owner</span></figcaption>
+          </figure>
+          <figure class="review" data-reveal style="--delay:.16s">
+            <blockquote>It arrived wrapped like something precious, which it is. I ordered a second one for my brother the same week.</blockquote>
+            <figcaption><strong>Marcus T.</strong><span>Saddle Bag owner</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter__panel" data-reveal>
+          <p class="eyebrow">The ledger</p>
+          <h2 id="newsletter-title">Be first to know when a new collection leaves the bench.</h2>
+          <p class="newsletter__copy">One letter a month — new pieces, workshop notes, and the occasional seconds sale. Nothing else, ever.</p>
+          <form class="field" data-newsletter novalidate>
+            <label class="sr-only" for="newsletter-email">Email address</label>
+            <input id="newsletter-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button class="btn btn--brass" type="submit">Subscribe
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </button>
+          </form>
+          <p class="newsletter__message" data-newsletter-message role="status"></p>
+          <p class="newsletter__fine">No spam. Leave any time. We only write when there is something worth showing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values" aria-labelledby="values-title">
+      <h2 class="sr-only" id="values-title">What we stand for</h2>
+      <div class="container values__grid">
+        <article class="value-card" data-reveal>
+          <img class="value-card__craft" src="assets/img/story-craftsman.jpg" alt="A craftsman shaping leather at his workbench" width="900" height="1200" loading="lazy">
+          <div class="value-card__body">
+            <p class="eyebrow">Made by hand</p>
+            <h3>Not manufactured.<br>Made.</h3>
+            <p>One bench, five makers, no assembly line.</p>
+          </div>
+        </article>
+        <article class="value-card" data-reveal style="--delay:.1s">
+          <img src="assets/img/tannery.jpg" alt="Vegetable-tanned hides drying in the sun" width="1500" height="1000" loading="lazy">
+          <div class="value-card__body">
+            <p class="eyebrow">Full-grain only</p>
+            <h3>Nothing corrected.<br>Nothing hidden.</h3>
+            <p>We buy the whole hide so the grain stays honest.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="Saddle and Grain, back to top">
+            <span class="brand__script">Saddle &amp; Grain</span>
+            <span class="brand__sub">Leather Goods</span>
+          </a>
+          <p>Leather goods for a life outdoors, made indoors by people who care about both.</p>
+          <p class="footer__address">418 Marion Street<br>Portland, Oregon 97205</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Shop">
+          <h3>Shop</h3>
+          <ul>
+            <li><a href="#shop">The Field Bifold</a></li>
+            <li><a href="#shop">The Slim Cardholder</a></li>
+            <li><a href="#saddle-bag">The Saddle Bag</a></li>
+            <li><a href="#crossbody">The Wayfarer</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Atelier">
+          <h3>Atelier</h3>
+          <ul>
+            <li><a href="#process">Our process</a></li>
+            <li><a href="#makers">The makers</a></li>
+            <li><a href="#newsletter">The ledger</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Care">
+          <h3>Care</h3>
+          <ul>
+            <li><a href="mailto:hello@saddlegrain.co">Leather care</a></li>
+            <li><a href="mailto:hello@saddlegrain.co">Repairs</a></li>
+            <li><a href="mailto:hello@saddlegrain.co">Shipping &amp; returns</a></li>
+            <li><a href="mailto:hello@saddlegrain.co">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Saddle &amp; Grain. All rights reserved.</p>
+        <p class="footer__credit">Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> · Demo template</p>
+        <div class="footer__social">
+          <a href="#top" data-soon="Instagram">Instagram</a>
+          <a href="#top" data-soon="Pinterest">Pinterest</a>
+          <a href="#top" data-soon="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <div class="drawer" data-cart-drawer aria-hidden="true">
+    <div class="drawer__backdrop" data-cart-close></div>
+    <aside class="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" tabindex="-1">
+      <header class="cart__head">
+        <h2 id="cart-title">Your bag <span data-cart-count-inline>(0)</span></h2>
+        <button class="close-btn" type="button" data-cart-close aria-label="Close bag">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+
+      <div class="cart__ship">
+        <p data-ship-message>Free shipping on orders over $150.</p>
+        <div class="meter"><span data-ship-bar></span></div>
+      </div>
+
+      <div class="cart__body">
+        <div class="cart__items" data-cart-items></div>
+        <div class="cart__empty" data-cart-empty>
+          <p class="eyebrow">Nothing here yet</p>
+          <p class="cart__empty-title">Your bag is empty.</p>
+          <p class="cart__empty-copy">Start with the piece that started it all — the Field Bifold.</p>
+          <button class="btn btn--dark" type="button" data-empty-shop>Explore the collection</button>
+        </div>
+      </div>
+
+      <footer class="cart__foot" data-cart-foot>
+        <div class="cart__subtotal"><span>Subtotal</span><span data-cart-subtotal>$0</span></div>
+        <p class="cart__note">Shipping and taxes calculated at checkout. Repairs guaranteed for life.</p>
+        <button class="btn btn--dark btn--full" type="button" data-checkout>Checkout
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </button>
+        <button class="cart__continue" type="button" data-cart-close>Continue shopping</button>
+      </footer>
+    </aside>
+  </div>
+
+  <!-- ============ QUICK VIEW ============ -->
+  <div class="modal" data-quickview-modal aria-hidden="true">
+    <div class="modal__backdrop" data-quickview-close></div>
+    <div class="quickview" role="dialog" aria-modal="true" aria-labelledby="qv-title" tabindex="-1">
+      <button class="close-btn quickview__close" type="button" data-quickview-close aria-label="Close details">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <div class="quickview__media">
+        <img data-qv-image src="assets/img/wallet-chestnut.jpg" alt="" width="900" height="900">
+      </div>
+      <div class="quickview__body">
+        <p class="eyebrow" data-qv-kicker>Everyday carry</p>
+        <h2 id="qv-title" data-qv-title>The Field Bifold</h2>
+        <p class="quickview__price" data-qv-price>$160</p>
+        <p class="quickview__copy" data-qv-copy></p>
+        <ul class="spec-list" data-qv-specs></ul>
+        <div class="quickview__actions">
+          <button class="btn btn--dark" type="button" data-qv-add>Add to bag
+            <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg>
+          </button>
+        </div>
+        <p class="fine">Free shipping over $150 · Lifetime repairs · 30-day returns</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SEARCH ============ -->
+  <div class="search" data-search-overlay aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search the workshop">
+    <button class="close-btn search__close" type="button" data-search-close aria-label="Close search">
+      <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="container search__inner">
+      <p class="eyebrow">Search the workshop</p>
+      <form class="search__form" role="search" data-search-form>
+        <label class="sr-only" for="search-input">Search pieces</label>
+        <input id="search-input" type="search" placeholder="Search pieces" autocomplete="off" data-search-input>
+        <button type="submit" class="search__submit" aria-label="Search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+      </form>
+      <div class="search__results" data-search-results aria-live="polite">
+        <p class="search__hint">Try “wallet”, “satchel”, or “crossbody”.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MOBILE MENU ============ -->
+  <div class="menu" id="mobile-menu" data-menu aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="menu__top">
+      <a class="brand" href="#top" data-menu-close>
+        <span class="brand__script">Saddle &amp; Grain</span>
+        <span class="brand__sub">Leather Goods</span>
+      </a>
+      <button class="close-btn" type="button" data-menu-close aria-label="Close menu">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+
+    <nav class="menu__nav" aria-label="Mobile">
+      <a href="#shop" data-menu-close><span>01</span> Shop</a>
+      <a href="#process" data-menu-close><span>02</span> Process</a>
+      <a href="#makers" data-menu-close><span>03</span> Makers</a>
+      <a href="#reviews" data-menu-close><span>04</span> Reviews</a>
+    </nav>
+
+    <div class="menu__foot">
+      <button class="btn btn--ghost" type="button" data-account-open>Log in</button>
+      <div class="menu__social">
+        <a href="#top" data-soon="Instagram">Instagram</a>
+        <a href="#top" data-soon="Pinterest">Pinterest</a>
+        <a href="#top" data-soon="YouTube">YouTube</a>
+      </div>
+      <a class="menu__mail" href="mailto:hello@saddlegrain.co">hello@saddlegrain.co</a>
+    </div>
+  </div>
+
+  <!-- ============ ACCOUNT ============ -->
+  <div class="modal" data-account-modal aria-hidden="true">
+    <div class="modal__backdrop" data-account-close></div>
+    <div class="account" role="dialog" aria-modal="true" aria-labelledby="account-title" tabindex="-1">
+      <button class="close-btn account__close" type="button" data-account-close aria-label="Close sign in">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <p class="eyebrow">Members</p>
+      <h2 id="account-title">Welcome back.</h2>
+      <p class="account__copy">Sign in to track orders, save pieces, and hear about new releases before they leave the bench.</p>
+      <form class="account__form" data-account-form>
+        <label>Email address
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" autocomplete="current-password" minlength="6" required>
+        </label>
+        <button class="btn btn--dark btn--full" type="submit">Sign in
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </button>
+      </form>
+      <p class="fine">Demo interface — no account data is sent or stored.</p>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
