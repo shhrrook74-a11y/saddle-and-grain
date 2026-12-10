@@ -8,6 +8,8 @@ gallery, product spotlights, reviews, newsletter and a full footer.
 Everything is built with plain HTML, CSS and JavaScript. No frameworks,
 build tools or dependencies are required.
 
+**Live demo:** https://shhrrook74-a11y.github.io/saddle-and-grain/
+
 ## Preview
 
 Open `index.html` in a browser.
@@ -67,3 +69,14 @@ no account data is stored.
 The photography is licensed from Unsplash and the fonts are open source;
 see `assets/img/CREDITS.txt`. The reference template’s proprietary
 assets, text and code were not copied.
+
+## Hosting
+
+The project is deployed as a static site with GitHub Pages:
+
+- Live URL: https://shhrrook74-a11y.github.io/saddle-and-grain/
+- Repository: https://github.com/shhrrook74-a11y/saddle-and-grain
+
+Every push to the `main` branch republishes the site automatically.
+`404.html` is picked up as the custom error page; `.nojekyll` keeps the
+build from running Jekyll.
