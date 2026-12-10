@@ -9,6 +9,10 @@
   const IS_AR = LANG === 'ar';
   const T = (window.SG_I18N && (window.SG_I18N[LANG] || window.SG_I18N.en)) || {};
   const tr = (key, fallback) => (T[key] !== undefined ? T[key] : fallback);
+  const TEMPLATE = window.SG_TEMPLATE || {};
+  const COMMERCE = TEMPLATE.commerce || {};
+  const CURRENCY = COMMERCE.currency || 'USD';
+  const CURRENCY_LOCALE = COMMERCE.locale || 'en-US';
 
   /* ------------------------------
      Catalog
@@ -97,7 +101,7 @@
   };
 
   const CART_KEY = 'saddle-grain-cart-v1';
-  const FREE_SHIP = 150;
+  const FREE_SHIP = Number(COMMERCE.freeShipping) > 0 ? Number(COMMERCE.freeShipping) : 150;
 
   /* ------------------------------
      Arabic catalogue + shared meta
@@ -204,9 +208,9 @@
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
 
-  const money = (value) => new Intl.NumberFormat('en-US', {
+  const money = (value) => new Intl.NumberFormat(CURRENCY_LOCALE, {
     style: 'currency',
-    currency: 'USD',
+    currency: CURRENCY,
     maximumFractionDigits: 0
   }).format(value);
 
@@ -339,7 +343,9 @@
 
     const remaining = Math.max(0, FREE_SHIP - total);
     if (!hasItems) {
-      shipMessage.textContent = T.shipNone || `Free shipping on orders over ${money(FREE_SHIP)}.`;
+      shipMessage.textContent = T.shipFreeAt
+        ? T.shipFreeAt(money(FREE_SHIP))
+        : (T.shipNone || `Free shipping on orders over ${money(FREE_SHIP)}.`);
     } else if (remaining > 0) {
       shipMessage.textContent = T.shipRemaining ? T.shipRemaining(money(remaining)) : `You are ${money(remaining)} away from free shipping.`;
     } else {
@@ -758,6 +764,9 @@
 
   $$('[data-soon]').forEach((link) => {
     link.addEventListener('click', (event) => {
+      const href = link.getAttribute('href') || '';
+      // A template owner can replace "#" with a real social URL; let it navigate.
+      if (href && href !== '#' && !href.startsWith('#')) return;
       event.preventDefault();
       const message = T.socialToast
         ? T.socialToast(link.dataset.soon)

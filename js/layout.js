@@ -9,6 +9,18 @@
   const root = document.documentElement;
   const lang = root.lang.toLowerCase().startsWith('ar') ? 'ar' : 'en';
   const T = window.SG_I18N[lang];
+  const CFG = window.SG_TEMPLATE || {};
+  const brandCfg = CFG.brand || {};
+  const contactCfg = CFG.contact || {};
+  const socialCfg = (CFG.social && CFG.social.length) ? CFG.social : [
+    { key: 'instagram', label: 'Instagram', url: '#' },
+    { key: 'pinterest', label: 'Pinterest', url: '#' },
+    { key: 'youtube', label: 'YouTube', url: '#' }
+  ];
+  const brandName = brandCfg.script || 'Saddle & Grain';
+  const brandSub = (brandCfg.subtitle && (brandCfg.subtitle[lang] || brandCfg.subtitle.en)) || T.brandSub;
+  const footerAddress = (contactCfg.address && (contactCfg.address[lang] || contactCfg.address.en)) || T.footerAddress;
+  const footerEmail = contactCfg.email || 'hello@saddlegrain.co';
   const page = document.body.dataset.page || 'home';
   const isHome = page === 'home';
   const activePage = page === 'product' ? 'shop' : page;
@@ -35,10 +47,16 @@
   )).join('');
 
   const brandMarkup = (extraClass = '') => `
-    <a class="brand ${extraClass}" href="index.html" aria-label="Saddle &amp; Grain — ${T.breadcrumbHome}">
-      <span class="brand__script">Saddle &amp; Grain</span>
-      <span class="brand__sub">${T.brandSub}</span>
+    <a class="brand ${extraClass}" href="index.html" aria-label="${brandName} — ${T.breadcrumbHome}">
+      <span class="brand__script">${brandName}</span>
+      <span class="brand__sub">${brandSub}</span>
     </a>`;
+
+  const socialMarkup = () => socialCfg.map((item) => (
+    item.url && item.url !== '#'
+      ? `<a href="${item.url}" target="_blank" rel="noopener">${item.label}</a>`
+      : `<a href="#top" data-soon="${item.label}">${item.label}</a>`
+  )).join('');
 
   const year = new Date().getFullYear();
 
@@ -86,11 +104,9 @@
         <button class="btn btn--ghost" type="button" data-account-open>${T.login}</button>
         <a class="lang-btn lang-btn--menu" href="${otherHref}" lang="${otherLang}" aria-label="${T.langSwitchAria}">${T.langSwitch}</a>
         <div class="menu__social">
-          <a href="#top" data-soon="Instagram">Instagram</a>
-          <a href="#top" data-soon="Pinterest">Pinterest</a>
-          <a href="#top" data-soon="YouTube">YouTube</a>
+          ${socialMarkup()}
         </div>
-        <a class="menu__mail" href="mailto:hello@saddlegrain.co">hello@saddlegrain.co</a>
+        <a class="menu__mail" href="mailto:${footerEmail}">${footerEmail}</a>
       </div>
     </div>`;
 
@@ -211,7 +227,7 @@
           <div class="footer__brand">
             ${brandMarkup('brand--footer')}
             <p>${T.footerDesc}</p>
-            <p class="footer__address">${T.footerAddress.replace(/\n/g, '<br>')}</p>
+            <p class="footer__address">${footerAddress.replace(/\n/g, '<br>')}</p>
           </div>
 
           <nav class="footer__col" aria-label="${T.footerShop}">
@@ -237,21 +253,19 @@
           <nav class="footer__col" aria-label="${T.footerCare}">
             <h3>${T.footerCare}</h3>
             <ul>
-              <li><a href="mailto:hello@saddlegrain.co">${T.careLeather}</a></li>
-              <li><a href="mailto:hello@saddlegrain.co">${T.careRepairs}</a></li>
-              <li><a href="mailto:hello@saddlegrain.co">${T.careShipping}</a></li>
+              <li><a href="mailto:${footerEmail}">${T.careLeather}</a></li>
+              <li><a href="mailto:${footerEmail}">${T.careRepairs}</a></li>
+              <li><a href="mailto:${footerEmail}">${T.careShipping}</a></li>
               <li><a href="contact.html">${T.careContact}</a></li>
             </ul>
           </nav>
         </div>
 
         <div class="footer__bottom">
-          <p>${T.copyright(year)}</p>
+          <p data-template-copyright>${T.copyright(year)}</p>
           <p class="footer__credit">${T.creditPrefix} <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> ${T.creditSuffix}</p>
           <div class="footer__social">
-            <a href="#top" data-soon="Instagram">Instagram</a>
-            <a href="#top" data-soon="Pinterest">Pinterest</a>
-            <a href="#top" data-soon="YouTube">YouTube</a>
+            ${socialMarkup()}
             <a class="lang-btn lang-btn--footer" href="${otherHref}" lang="${otherLang}" aria-label="${T.langSwitchAria}">${T.langSwitch}</a>
           </div>
         </div>

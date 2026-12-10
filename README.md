@@ -9,6 +9,10 @@ Everything is built with plain HTML, CSS and JavaScript. No frameworks,
 build tools or dependencies are required.
 
 **Live demo:** https://shhrrook74-a11y.github.io/saddle-and-grain/
+**Template version:** 1.0.0 · **Template guide:** [`TEMPLATE.md`](TEMPLATE.md)
+**Download kit:** https://github.com/shhrrook74-a11y/saddle-and-grain/releases/download/v1.0.0/saddle-and-grain-template-v1.0.0.zip
+
+![Saddle & Grain desktop home](preview/desktop-home.jpg)
 
 ## Pages
 
@@ -26,6 +30,11 @@ product ID or shop filter in the URL.
 
 ## Preview
 
+![Desktop home](preview/desktop-home.jpg)
+![Desktop shop](preview/desktop-shop.jpg)
+![Arabic home](preview/arabic-home.jpg)
+![Mobile home](preview/mobile-home.jpg)
+
 Opening English pages directly from disk works, but the Arabic pages and
 the shared layout load assets from parent folders, so use a local server
 for the full preview:
@@ -35,8 +44,27 @@ python -m http.server 8080
 # then open http://localhost:8080
 ```
 
+## Template configuration
+
+Edit `js/template.config.js` to change the brand wordmark, subtitle,
+contact details, social links, currency, free shipping threshold and
+default theme. The config is applied to the shared header/footer, contact
+blocks, social links, copyright and page titles.
+
+Three ready colour presets:
+
+- `espresso` (default) — dark chocolate, brass, cream
+- `cognac` — warm red-brown leather and copper
+- `oak` — olive-brown and muted gold
+
+Preview a preset without editing code with `?theme=cognac` or
+`?theme=oak`. See [`TEMPLATE.md`](TEMPLATE.md) for the full setup,
+product data, language and deployment guide.
+
 ## What is included
 
+- Reusable static **template kit** with central `js/template.config.js`
+- Three colour presets with `?theme=` preview support
 - Responsive header with transparent-to-solid scroll state and mobile menu
 - English / Arabic language switch with full RTL layout, Arabic type
   (Cairo + Amiri), translated product data and interface copy
@@ -58,8 +86,10 @@ python -m http.server 8080
 ```
 index.html / shop.html / product.html / about.html / contact.html / 404.html
 ar/index.html / ar/shop.html / ar/product.html / ar/about.html / ar/contact.html
-css/styles.css         design system and inner pages
+css/styles.css         design system, inner pages and theme presets
 css/rtl.css            Arabic RTL layer
+js/template.config.js  central brand, theme, contact and commerce config
+js/template.js         applies config, theme presets and shared placeholders
 js/i18n.js             English + Arabic interface copy
 js/main.js             catalogue, cart, search, quick view, menu, account
 js/layout.js           shared header, menu, overlays and footer for inner pages
@@ -69,6 +99,9 @@ js/pages.js            contact form
 assets/img/            local photography + CREDITS.txt
 assets/fonts/          self-hosted Latin + Arabic fonts + licenses
 assets/favicon.svg     monogram favicon
+preview/               marketing screenshots for the template kit
+TEMPLATE.md            setup and customisation guide
+LICENSE                template license (assets keep their own licenses)
 ```
 
 ## Make it yours

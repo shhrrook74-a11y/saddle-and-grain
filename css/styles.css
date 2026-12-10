@@ -3108,3 +3108,40 @@ section[id] { scroll-margin-top: 92px; }
 .page-hero--shop::before { background-image: url("../assets/img/process-tools.jpg"); }
 .page-hero--about::before { background-image: url("../assets/img/process-trace.jpg"); }
 .page-hero--contact::before { background-image: url("../assets/img/story-craftsman.jpg"); }
+
+/* =========================================================
+   TEMPLATE THEME PRESETS
+   Switch in js/template.config.js (theme.preset), or preview
+   a preset with ?theme=cognac / ?theme=oak / ?theme=espresso.
+   ========================================================= */
+html[data-theme="cognac"] {
+  --ink: #1a0e09;
+  --espresso: #2b1811;
+  --walnut: #60301f;
+  --coffee: #3b2015;
+  --brass: #b45f35;
+  --gold: #d68f5e;
+  --sand: #e5c3a4;
+  --taupe: #f0dfcc;
+  --cream: #fcf3e8;
+  --cream-dim: #f5e8d8;
+}
+
+html[data-theme="oak"] {
+  --ink: #13130d;
+  --espresso: #1e1e14;
+  --walnut: #49472f;
+  --coffee: #2c2b1e;
+  --brass: #8f8a52;
+  --gold: #bcb87e;
+  --sand: #d5d0ab;
+  --taupe: #e9e4d2;
+  --cream: #f8f3e2;
+  --cream-dim: #efe9d7;
+}
+
+.site-header.is-scrolled,
+.site-header--solid {
+  background: rgba(23, 17, 10, .95);
+  background: color-mix(in srgb, var(--ink) 95%, transparent);
+}

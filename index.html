@@ -6,6 +6,8 @@
   <title>Saddle &amp; Grain — Handmade Leather Goods</title>
   <meta name="description" content="Full-grain leather bags and small goods, cut, stitched and finished by hand in small batches. Built for a lifetime of use.">
   <meta name="theme-color" content="#17110a">
+  <script src="js/template.config.js"></script>
+  <script src="js/template.js"></script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
   <link rel="preload" as="font" href="assets/fonts/teko-var-latin.woff2" type="font/woff2" crossorigin>
@@ -78,8 +80,8 @@
       </button>
 
       <a class="brand" href="#top" aria-label="Saddle and Grain, back to top">
-        <span class="brand__script">Saddle &amp; Grain</span>
-        <span class="brand__sub">Leather Goods</span>
+        <span class="brand__script" data-template-brand>Saddle &amp; Grain</span>
+        <span class="brand__sub" data-template-brand-sub>Leather Goods</span>
       </a>
 
       <div class="header__actions">
@@ -465,11 +467,11 @@
       <div class="footer__grid">
         <div class="footer__brand">
           <a class="brand brand--footer" href="#top" aria-label="Saddle and Grain, back to top">
-            <span class="brand__script">Saddle &amp; Grain</span>
-            <span class="brand__sub">Leather Goods</span>
+            <span class="brand__script" data-template-brand>Saddle &amp; Grain</span>
+            <span class="brand__sub" data-template-brand-sub>Leather Goods</span>
           </a>
           <p>Leather goods for a life outdoors, made indoors by people who care about both.</p>
-          <p class="footer__address">418 Marion Street<br>Portland, Oregon 97205</p>
+          <p data-template-address class="footer__address">418 Marion Street<br>Portland, Oregon 97205</p>
         </div>
 
         <nav class="footer__col" aria-label="Shop">
@@ -495,21 +497,21 @@
         <nav class="footer__col" aria-label="Care">
           <h3>Care</h3>
           <ul>
-            <li><a href="mailto:hello@saddlegrain.co">Leather care</a></li>
-            <li><a href="mailto:hello@saddlegrain.co">Repairs</a></li>
-            <li><a href="mailto:hello@saddlegrain.co">Shipping &amp; returns</a></li>
-            <li><a href="mailto:hello@saddlegrain.co">Contact</a></li>
+            <li><a href="mailto:hello@saddlegrain.co" data-template-email-href>Leather care</a></li>
+            <li><a href="mailto:hello@saddlegrain.co" data-template-email-href>Repairs</a></li>
+            <li><a href="mailto:hello@saddlegrain.co" data-template-email-href>Shipping &amp; returns</a></li>
+            <li><a href="mailto:hello@saddlegrain.co" data-template-email-href>Contact</a></li>
           </ul>
         </nav>
       </div>
 
       <div class="footer__bottom">
-        <p>© <span data-year>2026</span> Saddle &amp; Grain. All rights reserved.</p>
+        <p data-template-copyright>© <span data-year>2026</span> Saddle &amp; Grain. All rights reserved.</p>
         <p class="footer__credit">Photography via <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> · Demo template</p>
         <div class="footer__social">
-          <a href="#top" data-soon="Instagram">Instagram</a>
-          <a href="#top" data-soon="Pinterest">Pinterest</a>
-          <a href="#top" data-soon="YouTube">YouTube</a>
+          <a href="#top" data-soon="Instagram" data-template-social="instagram">Instagram</a>
+          <a href="#top" data-soon="Pinterest" data-template-social="pinterest">Pinterest</a>
+          <a href="#top" data-soon="YouTube" data-template-social="youtube">YouTube</a>
           <a class="lang-btn lang-btn--footer" href="ar/index.html" lang="ar" aria-label="Switch to Arabic">AR</a>
         </div>
       </div>
@@ -606,8 +608,8 @@
   <div class="menu" id="mobile-menu" data-menu aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
     <div class="menu__top">
       <a class="brand" href="#top" data-menu-close>
-        <span class="brand__script">Saddle &amp; Grain</span>
-        <span class="brand__sub">Leather Goods</span>
+        <span class="brand__script" data-template-brand>Saddle &amp; Grain</span>
+        <span class="brand__sub" data-template-brand-sub>Leather Goods</span>
       </a>
       <button class="close-btn" type="button" data-menu-close aria-label="Close menu">
         <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
@@ -626,11 +628,11 @@
       <button class="btn btn--ghost" type="button" data-account-open>Log in</button>
       <a class="lang-btn lang-btn--menu" href="ar/index.html" lang="ar" aria-label="Switch to Arabic">AR</a>
       <div class="menu__social">
-        <a href="#top" data-soon="Instagram">Instagram</a>
-        <a href="#top" data-soon="Pinterest">Pinterest</a>
-        <a href="#top" data-soon="YouTube">YouTube</a>
+        <a href="#top" data-soon="Instagram" data-template-social="instagram">Instagram</a>
+        <a href="#top" data-soon="Pinterest" data-template-social="pinterest">Pinterest</a>
+        <a href="#top" data-soon="YouTube" data-template-social="youtube">YouTube</a>
       </div>
-      <a class="menu__mail" href="mailto:hello@saddlegrain.co">hello@saddlegrain.co</a>
+      <a class="menu__mail" href="mailto:hello@saddlegrain.co" data-template-email>hello@saddlegrain.co</a>
     </div>
   </div>
 
